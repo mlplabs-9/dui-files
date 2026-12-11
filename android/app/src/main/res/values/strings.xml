@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DUI Files</string>
+    <string name="fallback_sys_tag">Android System</string>
+    <string name="fallback_headline">System file manager unavailable</string>
+    <string name="fallback_lead">Your device software has restricted direct launch of Android\'s built-in DocumentsUI file manager.</string>
+    <string name="fallback_group_options">Available options</string>
+    <string name="fallback_storage_title">Storage settings</string>
+    <string name="fallback_storage_sub">Open Settings → Storage, then tap Files or Documents &amp; other</string>
+    <string name="fallback_retry_title">Retry direct launch</string>
+    <string name="fallback_retry_sub">Check Google DocumentsUI, AOSP DocumentsUI, and SAF root</string>
+    <string name="fallback_info_title">Why you see this screen</string>
+    <string name="fallback_info_sub">Some device makers disable direct shortcuts to DocumentsUI in system updates.</string>
+    <string name="fallback_btn_retry">Try again</string>
+    <string name="fallback_btn_storage">Open Storage</string>
+    <string name="fallback_retry_failed">DocumentsUI could not be opened directly on this device.</string>
+    <string name="fallback_storage_open_error">Could not open device Storage settings.</string>
+</resources>
